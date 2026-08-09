@@ -1,0 +1,61 @@
+algoritmo "verificadorFibonacci-3"
+
+var
+  n1, n2, n3, n4: inteiro
+
+inicio
+  escreval("=== Verificador de Sequência Fibonacci ===")
+  escreva("Digite o primeiro número: ")
+  leia(n1)
+  escreval(n1)
+
+  se n1 < 0 entao
+    escreva("Erro! Não é permitido digitar números negativos!")
+  fimse
+
+  escreva("Digite o segundo número: ")
+  leia(n2)
+  escreval(n2)
+
+  se n2 < 0 entao
+    escreva("Erro! Não é permitido digitar números negativos!")
+  fimse
+
+  escreva("Digite o terceiro número: ")
+  leia(n3)
+  escreval(n3)
+
+  se n3 < 0 entao
+    escreva("Erro! Não é permitido digitar números negativos!")
+  fimse
+
+  escreva("Digite o ÚLTIMO e quarto número: ")
+  leia(n4)
+  escreval(n4)
+
+  se n4 < 0 entao
+    escreva("Erro! Não é permitido números negativos!")
+  fimse
+
+  se (n3 = n1 + n2) e (n4 = n2 + n3) entao
+    escreva("Parabéns! Os números ", n1, ", ", n2, ", ", n3, " e ", n4, " formam uma sequência de FIBONACCI válida!")
+  senao
+    escreval("AVISO: Os números digitados não formam uma sequência de FIBONACCI válida!")
+    escreva("MOTIVO(S): ")
+
+    se n3 <> n1 + n2 entao
+      escreva("O terceiro número DEVE/PRECISA ser igual a ", n1 + n2, ". Sendo assim, a soma de (", n1, " + ", n2, "). ")
+    fimse
+
+    se n4 <> n2 + n3 entao
+      escreva("O quarto número DEVE/PRECISA ser igual a ", n2 + n3, ". Sendo assim, a soma de (", n2, " + ", n3, "). ")
+    fimse
+
+    se (n3 <> n1 + n2) e (n4 <> n2 + n3) entao
+      escreval("Em conclusão, foram encontrados os DOIS ERROS na sequência!")
+    fimse
+
+  fimse
+
+
+fimalgoritmo

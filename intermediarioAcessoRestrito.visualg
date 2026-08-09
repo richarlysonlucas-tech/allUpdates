@@ -1,0 +1,26 @@
+algoritmo "Nível - Intermediário - Acesso Restrito"
+
+var
+
+  digital: logico
+  nome, senha: caractere
+
+inicio
+
+  escreval("Faça Agora o seu Login para Entrar na Conta Corporativa Pessoal!")
+  escreva("Digite o E-mail do Usuário: ")
+    leia(nome)
+    escreval(nome)
+  escreva("Digital válida?! (Verificação de 2 Fatores/Passos): ")
+    leia(digital)
+    escreval(digital)
+  escreva("Qual a Senha que foi Criada pelo Usuário? ")
+    leia(senha)
+    escreval(senha)
+    se (digital) e (senha = "1Surpresa!") entao
+      escreval("Verificação Concluída com Sucesso! Entrando na Conta Agora...")
+    senao
+      escreval("Falha na verificação!!")
+    fimse
+
+fimalgoritmo

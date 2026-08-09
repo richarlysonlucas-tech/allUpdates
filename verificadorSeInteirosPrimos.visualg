@@ -1,0 +1,33 @@
+algoritmo "verificadorSeInteirosPrimos"
+
+var
+
+    numero, contador, qtdDivisores: inteiro
+
+inicio
+
+    escreval("(=VERIFICADOR SE INTEIROS SÃO PRIMOS=)")
+    escreva("Digite um número inteiro maior do que 1: ")
+    leia(numero)
+    escreval(numero)
+
+    se numero <= 1 entao
+        escreva("ATENÇÃO: PORQUÊ O NÚMERO ", numero, " NÃO É UM NÚMERO PRIMO!")
+    senao
+        qtdDivisores <- 0
+    
+        para contador de 1 ate numero faca
+            se numero mod contador = 0 entao
+                qtdDivisores <- qtdDivisores + 1
+            fimse
+        fimpara
+
+        se qtdDivisores = 2 entao
+            escreval("Parabéns! Você acertou! Porquê o número ", numero, " é primo!")
+        senao
+            escreval("ATENÇÃO: PORQUÊ O ", numero, " NÃO É UM NÚMERO PRIMO!")
+        fimse
+    fimse
+
+
+fimalgoritmo

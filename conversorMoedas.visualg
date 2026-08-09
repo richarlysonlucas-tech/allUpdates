@@ -1,0 +1,38 @@
+algoritmo "conversorMoedas"
+
+var
+
+        valorReais, cotacaoDolar, cotacaoPeso, cotacaoEuro : real
+        opcao : inteiro
+
+inicio
+
+        cotacaoDolar <- 5.40
+        cotacaoEuro <- 5.90
+        cotacaoPeso <- 0.028
+
+        escreva("Digite o valor em reais: R$ ")
+        leia(valorReais)
+        escreval(valorReais:8:2)
+
+        escreval("=== MENU P/ CONVERTER ===")
+        escreval("1. Dólar")
+        escreval("2. Euro")
+        escreval("3. Peso Argentino")
+        escreva("Escolha uma opção: ")
+        leia(opcao)
+        escreval(opcao)
+
+        escolha opcao
+                caso 1
+                        escreval("Valor: US$ ", valorReais / cotacaoDolar :8:2)
+                caso 2
+                        escreval("Valor: € ", valorReais / cotacaoEuro :8:2)
+                caso 3
+                        escreval("Valor: ARS$ ", valorReais / cotacaoPeso :8:2)
+                outrocaso
+                        escreval("Opção inválida. Digite 1, 2 ou 3!")
+                fimescolha
+
+
+fimalgoritmo

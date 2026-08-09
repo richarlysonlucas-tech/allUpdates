@@ -1,0 +1,41 @@
+algoritmo
+
+  var
+
+  n1,n2,resultado:real
+  operacao:caractere
+
+  inicio
+
+    escreval("=Calculadora Básica Pessoal=")
+    escreva("Digite qual o primeiro número a ser utilizado na operação matemática? ")
+      leia(n1)
+      escreval(n1)
+    escreva("E digite qual o segundo número a ser utilizado na operação matemática? ")
+      leia(n2)
+      escreval(n2)
+    escreva("Digite uma das operações: (+, -, *, /): ")
+      leia(operacao)
+      escreval(operacao)
+        escolha operacao
+          caso "+"
+            resultado<-n1+n2
+            escreval("Resultado: ",resultado)
+          caso "-"
+            resultado<-n1-n2
+            escreval("Resultado: ",resultado)
+          caso "*"
+            resultado<-n1*n2
+            escreval("Resultado: ",resultado)
+          caso "/"
+            se n2 <> 0 entao
+              resultado<-n1/n2
+              escreval("Resultado: ",resultado)
+            senao
+              escreval("Erro: Divisão por zero!")
+            fimse
+          outrocaso
+            escreval("Operação inválida!")
+        fimescolha
+
+fimalgoritmo

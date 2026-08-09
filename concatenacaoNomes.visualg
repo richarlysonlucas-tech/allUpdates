@@ -1,0 +1,16 @@
+algoritmo "concatenacaoNomes"
+
+var
+    nome, sobrenome : caractere
+
+inicio
+    escreva("Qual o primeiro nome? ")
+    leia(nome)
+    escreval(nome)
+    escreva("E qual o sobrenome? ")
+    leia(sobrenome)
+    escreval(sobrenome)
+    escreval("Olá, ", nome, " ", sobrenome, "! Seja bem-vindo(a)!")
+
+
+fimalgoritmo
