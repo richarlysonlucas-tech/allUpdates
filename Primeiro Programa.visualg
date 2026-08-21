@@ -1,0 +1,28 @@
+algoritmo "Aprovação Escolar"
+
+var
+
+nota1, nota2, media: real
+nome: caractere
+
+inicio
+
+  escreval("---Algoritmo criado para calcular as notas da UNINASSAU---")
+  escreva("Antes de iniciar a calculadora, preciso saber qual o nome que você vai me apresentar pela instituição de ensino, sendo assim, qual é o nome? ")
+  leia(nome)
+  escreval(nome)
+  escreva("Qual foi a primeira nota que você recebeu/tirou? ")
+  leia(nota1)
+  escreval(nota1)
+  escreva("Beleza, e qual foi a sua segunda nota que você tirou/recebeu? ")
+  leia(nota2)
+  escreval(nota2)
+  media <- ((nota1 + nota2) / 2)
+  se (media >= 7) entao
+    escreval("Sendo assim, você está aprovado!") senao
+    se (media < 7) entao
+      escreva("Sendo assim, infelizmente você está reprovado por média!")
+    fimse
+  fimse
+
+fimalgoritmo

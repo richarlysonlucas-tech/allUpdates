@@ -1,0 +1,30 @@
+algoritmo "Maior de Dois"
+
+var
+
+valor1, valor2: real
+nome: caractere
+
+inicio
+
+  escreval("---Algoritmo criado como resposta entre dois valores distintos/iguais---")
+  escreva("Qual o seu nome? ")
+  leia(nome)
+  escreval(nome)
+  escreva("Qual o valor 1? ")
+  leia(valor1)
+  escreval(valor1)
+  escreva("Qual o valor 2? ")
+  leia(valor2)
+  escreval(valor2)
+  se (valor1 > valor2) entao
+    escreval("O valor 1 é maior do que o valor 2!") senao
+    se (valor2 > valor1) entao
+      escreval("O valor 2 é maior do que o valor 1!") senao
+      se (valor1 = valor2) entao
+        escreva("Os valores são iguais!")
+      fimse
+    fimse
+  fimse
+
+fimalgoritmo
